@@ -1,0 +1,1 @@
+{ "*.{js,cjs,mjs}": ["npm run precommit:affected-tests"] }

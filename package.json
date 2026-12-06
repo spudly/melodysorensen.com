@@ -1,0 +1,32 @@
+{
+  "lint-staged": {
+    "*.{js,cjs,mjs,json,md,html}": [
+      "prettier --write"
+    ],
+    "*.{js,cjs,mjs}": [
+      "eslint --fix"
+    ],
+    ".github/workflows/*.{yml,yaml}": [
+      "spudly-tooling actionlint --staged"
+    ]
+  },
+  "name": "melodysorensen.com",
+  "private": true,
+  "scripts": {
+    "precommit:affected-tests": "node tools/precommitAffectedTests.mjs",
+    "prepare": "husky"
+  },
+  "type": "module",
+  "version": "1.0.0",
+  "devDependencies": {
+    "@commitlint/cli": "^21.3.0",
+    "@spudly/commitlint-config": "^0.2.1",
+    "@spudly/eslint-config": "^0.8.0",
+    "@spudly/tooling": "^0.2.1",
+    "eslint": "^10.16.0",
+    "github-actionlint": "^1.7.12",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.7.0",
+    "prettier": "^3.10.2"
+  }
+}

@@ -23,7 +23,7 @@
     "@spudly/commitlint-config": "^0.2.1",
     "@spudly/eslint-config": "^0.8.0",
     "@spudly/tooling": "^0.2.1",
-    "eslint": "^10.16.0",
+    "eslint": "^10.17.0",
     "github-actionlint": "^1.7.12",
     "husky": "^9.1.7",
     "lint-staged": "^17.7.0",
